@@ -3,15 +3,16 @@
 using namespace std;
 
 //Saqib Rehman (sr10128) OOP-L2
-//Reference: https://www.w3schools.com/cpp/cpp_ref_vector.asp
 
 Matrix::Matrix(const int rows, const int cols){
+    this->rows = rows;
+    this->cols = cols;
     elements.resize(rows * cols, 0.0);
 }
 Matrix::Matrix(Matrix const& other){
     rows = other.getRows();
     cols = other.getCols();
-    elements = other.elements;
+    elements = other.elements; 
 }
 Matrix Matrix::operator+(const Matrix& other) const{
     Matrix result(rows, cols);
@@ -48,9 +49,11 @@ int Matrix::getElementsSize() const{
 
 }
 double Matrix::getElement(const int row, const int col) const{
+    
     return elements[row * cols + col];
 }
 void Matrix::setElement(const int row, const int col, const double value){
+    
     elements[row * cols + col] = value;
 }
 Matrix Matrix::operator*(const Matrix& other) const{
@@ -83,6 +86,4 @@ bool Matrix::operator==(const Matrix& other) const{
         }
     }
     return true;
-}      
-    
-    
+}
