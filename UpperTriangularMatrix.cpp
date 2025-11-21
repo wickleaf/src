@@ -3,7 +3,7 @@
 #include <vector>
 
 using namespace std;
-
+//Saqib Rehman (sr10128) OOP-L2
 
 int getUpperTriangularIndex(const int row, const int col, const int n) {
     return n * row + col - (row * (row + 1) / 2);

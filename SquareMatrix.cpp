@@ -3,7 +3,6 @@
 using namespace std;
 
 //Saqib Rehman (sr10128) OOP-L2
-// Square Matrix
 
 SquareMatrix::SquareMatrix(const int size) : Matrix(size, size){
 }

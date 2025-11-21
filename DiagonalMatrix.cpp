@@ -3,7 +3,7 @@
 #include <vector>
 
 using namespace std;
-
+//Saqib Rehman (sr10128) OOP-L2
 
 DiagonalMatrix::DiagonalMatrix(const int size) : SquareMatrix(size) {
 

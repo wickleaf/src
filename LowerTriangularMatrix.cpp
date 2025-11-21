@@ -3,7 +3,7 @@
 #include <vector>
 
 using namespace std;
-
+//Saqib Rehman (sr10128) OOP-L2
 
 int getLowerTriangularIndex(const int row, const int col) {
     return row * (row + 1) / 2 + col;
